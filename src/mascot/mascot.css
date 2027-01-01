@@ -1,0 +1,284 @@
+.bb-mascot {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+.bb-art {
+  display: block;
+  overflow: visible;
+  --in-x: 0%;
+  --out-x: 1%;
+  --lean: -10deg;
+}
+.bb-art.bb-aqua {
+  --in-x: 13%;
+  --out-x: -9%;
+  --lean: 9deg;
+}
+.bb-art.bb-mobile {
+  --in-x: -10%;
+  --out-x: 8%;
+}
+.bb-art g {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.bb-art .bb-flag {
+  transform-origin: 15% 100%;
+}
+.bb-art .bb-door {
+  transform-origin: center bottom;
+}
+.bb-art .bb-head {
+  transform-origin: 50% 80%;
+}
+.bb-caption {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  background: #0b356a;
+  border: 1px solid white;
+  border-radius: 4px;
+  padding: 1px 4px;
+  color: white;
+  font:
+    600 12px/1.3 system-ui,
+    sans-serif;
+  white-space: nowrap;
+  text-shadow: none;
+}
+
+/* Opening and closing are separate phases, so a slow operation holds its pose. */
+.bb-mascot[data-action='blink'] .bb-eye {
+  animation: bb-blink 160ms steps(2, end) both;
+}
+.bb-mascot[data-action='input'] .bb-head {
+  animation: bb-peek 360ms ease-out both;
+}
+.bb-mascot[data-action='encrypt'] .bb-slot {
+  animation: bb-open 300ms ease-in-out both;
+}
+.bb-mascot[data-action='encrypt'] .bb-mouth {
+  animation: bb-inhale 300ms ease-out both;
+}
+.bb-mascot[data-action='encrypt'] .bb-letter {
+  animation: bb-feed 300ms ease-in both;
+}
+.bb-mascot[data-finish='true'] .bb-letter {
+  animation: bb-swallow 100ms ease-out both;
+}
+.bb-mascot[data-finish='true'] .bb-door {
+  animation: bb-close 255ms ease-out both;
+}
+.bb-mascot[data-finish='true'] .bb-slot {
+  animation: none;
+}
+.bb-mascot[data-action='decrypting'] .bb-letter {
+  opacity: 0;
+}
+.bb-mascot[data-action='decrypting'] .bb-door {
+  opacity: 1;
+}
+.bb-mascot[data-action='decrypted'] .bb-letter {
+  animation: bb-deliver 550ms ease-in-out both;
+}
+.bb-mascot[data-action='decrypted'] .bb-door {
+  animation: bb-release 170ms ease-in both;
+}
+.bb-mascot[data-action='copy'] .bb-flag {
+  animation: bb-wave 750ms ease-in-out both;
+}
+.bb-mascot[data-action='error'] .bb-head {
+  animation: bb-tilt 1100ms ease-in-out both;
+}
+.bb-mascot[data-action='error'] .bb-brow {
+  animation: bb-doubt 1100ms ease-in-out both;
+}
+.bb-mascot[data-action='error'] .bb-mouth {
+  animation: bb-frown 1100ms ease-in-out both;
+}
+
+@keyframes bb-blink {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  42%,
+  58% {
+    transform: scaleY(0.17);
+  }
+}
+@keyframes bb-peek {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  36%,
+  61% {
+    transform: translateY(-10%);
+  }
+  88% {
+    transform: translateY(1.5%);
+  }
+}
+@keyframes bb-open {
+  0% {
+    transform: scaleY(1);
+  }
+  55% {
+    transform: scaleY(1.32);
+  }
+  100% {
+    transform: scaleY(1.1);
+  }
+}
+@keyframes bb-inhale {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  55% {
+    transform: translateY(-40%) scale(0.68, 1.7);
+  }
+}
+@keyframes bb-feed {
+  0% {
+    transform: translateY(0);
+  }
+  28% {
+    transform: translateY(6%);
+  }
+  100% {
+    transform: translate(var(--in-x), -13%) scale(0.82, 0.48);
+  }
+}
+@keyframes bb-swallow {
+  from {
+    transform: translate(var(--in-x), -13%) scale(0.82, 0.48);
+    opacity: 1;
+  }
+  to {
+    transform: translate(var(--in-x), -31%) scale(0.7, 0.04);
+    opacity: 0;
+  }
+}
+@keyframes bb-close {
+  0% {
+    transform: scaleY(0);
+    opacity: 1;
+  }
+  68% {
+    transform: scaleY(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+@keyframes bb-release {
+  from {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  to {
+    transform: scaleY(0);
+    opacity: 1;
+  }
+}
+@keyframes bb-deliver {
+  0%,
+  20% {
+    transform: translate(var(--in-x), -30%) scale(0.8, 0.03);
+    opacity: 0;
+  }
+  34% {
+    opacity: 1;
+  }
+  65% {
+    transform: translate(var(--out-x), 8%) scale(1.08);
+  }
+  84% {
+    transform: translateY(-3%) scale(0.97);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+@keyframes bb-wave {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+  18%,
+  49% {
+    transform: translateY(-21%) rotate(17deg);
+  }
+  33%,
+  65% {
+    transform: translateY(-21%) rotate(-16deg);
+  }
+  80% {
+    transform: translateY(-12%) rotate(0);
+  }
+}
+@keyframes bb-tilt {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  18%,
+  80% {
+    transform: rotate(var(--lean)) translateY(-2%);
+  }
+}
+@keyframes bb-doubt {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  18%,
+  80% {
+    opacity: 1;
+  }
+}
+@keyframes bb-frown {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  18%,
+  80% {
+    transform: scaleY(-0.65);
+  }
+}
+.bb-mascot[data-still='true'] .bb-art g,
+.bb-mascot[data-still='true'] .bb-art path {
+  animation: none;
+}
+.bb-mascot[data-still='true'][data-action='input'] .bb-head {
+  transform: translateY(-6%);
+}
+.bb-mascot[data-still='true'][data-finish='true'] .bb-letter {
+  opacity: 0;
+}
+.bb-mascot[data-still='true'][data-finish='true'] .bb-door {
+  opacity: 1;
+}
+.bb-mascot[data-still='true'][data-action='decrypted'] .bb-letter {
+  transform: translate(var(--out-x), 6%);
+}
+.bb-mascot[data-still='true'][data-action='copy'] .bb-flag {
+  transform: translateY(-17%) rotate(14deg);
+}
+.bb-mascot[data-still='true'][data-action='error'] .bb-brow {
+  opacity: 1;
+}
+.bb-mascot[data-still='true'][data-action='error'] .bb-mouth {
+  transform: scaleY(-0.7);
+}

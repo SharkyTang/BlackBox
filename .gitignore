@@ -1,0 +1,23 @@
+# Dependencies, builds and local configuration
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.local
+*.log
+.DS_Store
+*.tsbuildinfo
+__pycache__/
+
+# Local design references, delivery archives and generated QA evidence
+/BLACKBOX-Handoff/
+/reference/
+/BLACKBOX*.zip
+/PROGRESS.md
+/design-qa.md
+/docs/qa/*
+!/docs/qa/README.md
+/playwright-report/
+/test-results/

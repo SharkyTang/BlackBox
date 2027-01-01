@@ -1,0 +1,278 @@
+{
+  "purpose": "BLACKBOX 公开测试夹具。不得进入生产资源或在真实加密中使用测试盐和 IV。",
+  "emoji_v1": [
+    "😀",
+    "😃",
+    "😄",
+    "😁",
+    "😆",
+    "😅",
+    "😂",
+    "🤣",
+    "😊",
+    "😇",
+    "🙂",
+    "🙃",
+    "😉",
+    "😌",
+    "😍",
+    "🥰"
+  ],
+  "utf8": [
+    {
+      "text": "晚安",
+      "bytes": 6,
+      "hex": "E6 99 9A E5 AE 89",
+      "binary": "11100110 10011001 10011010 11100101 10101110 10001001",
+      "octal": "346 231 232 345 256 211",
+      "decimal": "230 153 154 229 174 137",
+      "base64": "5pma5a6J",
+      "unicode": "U+665A U+5B89",
+      "emoji": "EM1.😍😂😇😇😇🙂😍😅🙂😍😊😇"
+    },
+    {
+      "text": "GO!",
+      "bytes": 3,
+      "hex": "47 4F 21",
+      "binary": "01000111 01001111 00100001",
+      "octal": "107 117 041",
+      "decimal": "71 79 33",
+      "base64": "R08h",
+      "unicode": "U+0047 U+004F U+0021",
+      "emoji": "EM1.😆🤣😆🥰😄😃"
+    },
+    {
+      "text": "A🦈中",
+      "bytes": 8,
+      "hex": "41 F0 9F A6 88 E4 B8 AD",
+      "binary": "01000001 11110000 10011111 10100110 10001000 11100100 10111000 10101101",
+      "octal": "101 360 237 246 210 344 270 255",
+      "decimal": "65 240 159 166 136 228 184 173",
+      "base64": "QfCfpojkuK0=",
+      "unicode": "U+0041 U+1F988 U+4E2D",
+      "emoji": "EM1.😆😃🥰😀😇🥰🙂😂😊😊😍😆🙃😊🙂😌"
+    },
+    {
+      "text": "  汤圆🍡\n明天见！  ",
+      "bytes": 27,
+      "hex": "20 20 E6 B1 A4 E5 9C 86 F0 9F 8D A1 0A E6 98 8E E5 A4 A9 E8 A7 81 EF BC 81 20 20",
+      "binary": "00100000 00100000 11100110 10110001 10100100 11100101 10011100 10000110 11110000 10011111 10001101 10100001 00001010 11100110 10011000 10001110 11100101 10100100 10101001 11101000 10100111 10000001 11101111 10111100 10000001 00100000 00100000",
+      "octal": "040 040 346 261 244 345 234 206 360 237 215 241 012 346 230 216 345 244 251 350 247 201 357 274 201 040 040",
+      "decimal": "32 32 230 177 164 229 156 134 240 159 141 161 10 230 152 142 229 164 169 232 167 129 239 188 129 32 32",
+      "base64": "ICDmsaTlnIbwn42hCuaYjuWkqeinge+8gSAg",
+      "unicode": "U+0020 U+0020 U+6C64 U+5706 U+1F361 U+000A U+660E U+5929 U+89C1 U+FF01 U+0020 U+0020",
+      "emoji": "EM1.😄😀😄😀😍😂🙃😃🙂😆😍😅😇😉😊😂🥰😀😇🥰😊😌🙂😃😀🙂😍😂😇😊😊😍😍😅🙂😆🙂😇😍😊🙂🤣😊😃😍🥰🙃😉😊😃😄😀😄😀"
+    },
+    {
+      "text": "😀",
+      "bytes": 4,
+      "hex": "F0 9F 98 80",
+      "binary": "11110000 10011111 10011000 10000000",
+      "octal": "360 237 230 200",
+      "decimal": "240 159 152 128",
+      "base64": "8J+YgA==",
+      "unicode": "U+1F600",
+      "emoji": "EM1.🥰😀😇🥰😇😊😊😀"
+    },
+    {
+      "text": "é",
+      "bytes": 3,
+      "hex": "65 CC 81",
+      "binary": "01100101 11001100 10000001",
+      "octal": "145 314 201",
+      "decimal": "101 204 129",
+      "base64": "ZcyB",
+      "unicode": "U+0065 U+0301",
+      "emoji": "EM1.😂😅😉😉😊😃"
+    },
+    {
+      "text": "é",
+      "bytes": 2,
+      "hex": "C3 A9",
+      "binary": "11000011 10101001",
+      "octal": "303 251",
+      "decimal": "195 169",
+      "base64": "w6k=",
+      "unicode": "U+00E9",
+      "emoji": "EM1.😉😁🙂😇"
+    },
+    {
+      "text": "👩‍👩‍👧‍👦",
+      "bytes": 25,
+      "hex": "F0 9F 91 A9 E2 80 8D F0 9F 91 A9 E2 80 8D F0 9F 91 A7 E2 80 8D F0 9F 91 A6",
+      "binary": "11110000 10011111 10010001 10101001 11100010 10000000 10001101 11110000 10011111 10010001 10101001 11100010 10000000 10001101 11110000 10011111 10010001 10100111 11100010 10000000 10001101 11110000 10011111 10010001 10100110",
+      "octal": "360 237 221 251 342 200 215 360 237 221 251 342 200 215 360 237 221 247 342 200 215 360 237 221 246",
+      "decimal": "240 159 145 169 226 128 141 240 159 145 169 226 128 141 240 159 145 167 226 128 141 240 159 145 166",
+      "base64": "8J+RqeKAjfCfkanigI3wn5Gn4oCN8J+Rpg==",
+      "unicode": "U+1F469 U+200D U+1F469 U+200D U+1F467 U+200D U+1F466",
+      "emoji": "EM1.🥰😀😇🥰😇😃🙂😇😍😄😊😀😊😌🥰😀😇🥰😇😃🙂😇😍😄😊😀😊😌🥰😀😇🥰😇😃🙂🤣😍😄😊😀😊😌🥰😀😇🥰😇😃🙂😂"
+    },
+    {
+      "text": "﻿A\u0000B",
+      "bytes": 6,
+      "hex": "EF BB BF 41 00 42",
+      "binary": "11101111 10111011 10111111 01000001 00000000 01000010",
+      "octal": "357 273 277 101 000 102",
+      "decimal": "239 187 191 65 0 66",
+      "base64": "77u/QQBC",
+      "unicode": "U+FEFF U+0041 U+0000 U+0042",
+      "emoji": "EM1.😍🥰🙃🙃🙃🥰😆😃😀😀😆😄"
+    },
+    {
+      "text": "\r\n",
+      "bytes": 2,
+      "hex": "0D 0A",
+      "binary": "00001101 00001010",
+      "octal": "015 012",
+      "decimal": "13 10",
+      "base64": "DQo=",
+      "unicode": "U+000D U+000A",
+      "emoji": "EM1.😀😌😀🙂"
+    }
+  ],
+  "morse": [
+    {
+      "text": "SOS",
+      "code": "... --- ..."
+    },
+    {
+      "text": "GO 9",
+      "code": "--. --- / ----."
+    }
+  ],
+  "mojibake": [
+    {
+      "text": "晚安",
+      "mode": "UTF-8 bytes read as GBK",
+      "code": "鏅氬畨"
+    },
+    {
+      "text": "你好",
+      "mode": "UTF-8 bytes read as GBK",
+      "code": "浣犲ソ"
+    },
+    {
+      "text": "测试",
+      "mode": "UTF-8 bytes read as GBK",
+      "code": "娴嬭瘯"
+    }
+  ],
+  "classic": [
+    {
+      "mode": "caesar",
+      "shift": 3,
+      "text": "Abc XyZ!",
+      "code": "Def AbC!"
+    },
+    {
+      "mode": "vigenere",
+      "key": "LEMON",
+      "text": "ATTACK AT DAWN",
+      "code": "LXFOPV EF RNHR"
+    },
+    {
+      "mode": "atbash",
+      "text": "Hello, Z!",
+      "code": "Svool, A!"
+    },
+    {
+      "mode": "rail-fence",
+      "rails": 3,
+      "text": "WEAREDISCOVEREDFLEEATONCE",
+      "code": "WECRLTEERDSOEEFEAOCAIVDEN"
+    },
+    {
+      "mode": "bacon26",
+      "text": "ABZ",
+      "code": "AAAAA AAAAB BBAAB"
+    },
+    {
+      "mode": "enigma",
+      "rotors": [
+        "I",
+        "II",
+        "III"
+      ],
+      "reflector": "B",
+      "rings": "AAA",
+      "start": "AAA",
+      "plugboard": [],
+      "text": "AAAAA",
+      "code": "BDZGO",
+      "end": "AAF"
+    }
+  ],
+  "reject": [
+    {
+      "mode": "hex",
+      "input": "4"
+    },
+    {
+      "mode": "hex",
+      "input": "C3 28"
+    },
+    {
+      "mode": "hex",
+      "input": "GG"
+    },
+    {
+      "mode": "binary",
+      "input": "00000002"
+    },
+    {
+      "mode": "octal",
+      "input": "400"
+    },
+    {
+      "mode": "decimal",
+      "input": "256"
+    },
+    {
+      "mode": "base64",
+      "input": "Zg="
+    },
+    {
+      "mode": "unicode",
+      "input": "U+D800"
+    },
+    {
+      "mode": "unicode",
+      "input": "U+110000"
+    },
+    {
+      "mode": "morse",
+      "input": "......"
+    },
+    {
+      "mode": "emoji",
+      "input": "EM1.😀"
+    },
+    {
+      "mode": "emoji",
+      "input": "EM1.😀🐈"
+    },
+    {
+      "mode": "emoji",
+      "input": "EM2.😀😀"
+    },
+    {
+      "mode": "bacon26",
+      "input": "BBBBB"
+    },
+    {
+      "mode": "secure",
+      "input": "BB1.q9Qk2XR7m..."
+    }
+  ],
+  "secure": {
+    "version": "BB1",
+    "testOnly": true,
+    "passphrase": "专用于测试-月光邮局-2027-TEST",
+    "text": "晚安",
+    "saltHex": "000102030405060708090a0b0c0d0e0f",
+    "ivHex": "101112131415161718191a1b",
+    "aad": "BB1",
+    "iterations": 600000,
+    "packet": "BB1.AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaG0cMWvrSDD_LxOIA1NhFjX1MH5ycN4k"
+  }
+}
