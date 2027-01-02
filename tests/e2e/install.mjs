@@ -53,6 +53,18 @@ try {
     assert.ok(standalone && hex)
     report[offline ? 'offline' : 'online'] = { standalone, hex, navigatorOnline: online }
     await p.screenshot({ path: 'docs/qa/installed-' + (offline ? 'offline' : 'online') + '.png' })
+    assert.equal(await p.locator('.status a[data-link]').count(), 2)
+    if (offline) {
+      await p.click('.status [data-link=repo]')
+      await p.waitForSelector('dialog.panel .offline-link')
+      await p.keyboard.press('Escape')
+      await p.click('.status .byline')
+      await p.click('.about-panel summary')
+      await p.waitForFunction(() => document.querySelector('.about-qr')?.naturalWidth >= 150)
+      assert.equal(await p.locator('.star-counter').count(), 0)
+      await p.screenshot({ path: 'docs/qa/installed-qr.png' })
+      report.offline.aboutQrAndLinkPrompt = true
+    }
     await p.close()
   }
 } finally {

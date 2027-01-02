@@ -587,9 +587,6 @@
     width: 1.4em;
     height: 1em;
   }
-  .desktop .status .mobile-clear {
-    min-height: 32px;
-  }
 }
 @media (max-width: 699.98px) {
   .desktop .brand h1 {
@@ -609,9 +606,6 @@
   }
   .desktop .mini-paste {
     font-size: max(16px, 0.88em);
-  }
-  .status .mobile-clear {
-    min-width: 48px;
   }
   .desktop .feedback .icon {
     align-self: flex-start;

@@ -81,6 +81,15 @@ function Pane({ d, out = false }: { d: Desk; out?: boolean }) {
           <Icon name={code ? 'mail' : 'pen'} />
           {label}
         </label>
+        {secure && !out && (
+          <button className="mobile-clear" onClick={d.clear}>
+            <Icon name="clear" />
+            清空
+          </button>
+        )}
+        {secure && out && (d.output || d.password || (!d.decode && d.input)) && (
+          <small className="mobile-timer">{d.seconds} 秒后清除</small>
+        )}
         {!out && (
           <button className="mini-paste" onClick={d.paste}>
             <Icon name="mcopy" />
@@ -308,7 +317,7 @@ export function Editor({ d, open }: { d: Desk; open: Open }) {
           >
             <Icon name="info" />
             <span role="status">{message}</span>
-            {!secure && !d.input && <button onClick={d.example}>试试示例</button>}
+            {!secure && (!d.input || mode === 'hex') && <button onClick={d.example}>试试示例</button>}
             {mode === 'morse' && !secure && !options.extended && (
               <button onClick={() => d.changeOptions({ ...options, extended: true })}>切到 M1 扩展</button>
             )}

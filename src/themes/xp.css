@@ -1,0 +1,400 @@
+.xp-shortcuts {
+  display: none;
+}
+
+@media (min-width: 700px) {
+  /* Keep the existing edge artwork for the default, centred window. Only
+     compose a full landscape when the desktop itself is visible. */
+  .desktop.xp:is(.window-hidden, :has(> .xp-shortcuts)) > .wall {
+    overflow: hidden;
+    background: linear-gradient(#096dfb, #2784fd 22%, #4ea2fc 46%, #8ac4fd 57%, #c2e2ff 63%);
+  }
+
+  .desktop.xp:is(.window-hidden, :has(> .xp-shortcuts)) > .wall::before {
+    display: none;
+  }
+  .xp .wall .cloud-field {
+    position: absolute;
+    inset: 0;
+    background: none;
+  }
+  .cloud-field i {
+    position: absolute;
+    background-size: 100% 100%;
+    mask-image: radial-gradient(ellipse 50% 50%, black 55%, transparent 100%);
+  }
+  .cloud-field i:first-child,
+  .cloud-field i:nth-child(2) {
+    mask-image: radial-gradient(ellipse 51% 100% at center top, black 52%, transparent 100%);
+  }
+  .cloud-field i:nth-child(6) {
+    mask-image: radial-gradient(ellipse 95% 53% at right center, black 60%, transparent 100%);
+  }
+  .cloud-field i:nth-child(1) {
+    left: 60.76%;
+    top: 0%;
+    width: 26.8%;
+    height: 16.9%;
+    background-image: url(../assets/xp-cloud-high.png);
+  }
+  .cloud-field i:nth-child(2) {
+    left: -6%;
+    top: -4.35%;
+    width: 25%;
+    height: 13%;
+    background-image: url(../assets/xp-cloud-high.png);
+  }
+  .cloud-field i:nth-child(3) {
+    left: 38.99%;
+    top: 8.7%;
+    width: 18.6%;
+    height: 13%;
+    background-image: url(../assets/xp-cloud-tuft.png);
+  }
+  .cloud-field i:nth-child(4) {
+    left: 11.74%;
+    top: 20.97%;
+    width: 19%;
+    height: 11.5%;
+    background-image: url(../assets/xp-cloud-puff.png);
+  }
+  .cloud-field i:nth-child(5) {
+    left: 49.41%;
+    top: 20.91%;
+    width: 19%;
+    height: 9.5%;
+    background-image: url(../assets/xp-cloud-puff.png);
+  }
+  .cloud-field i:nth-child(6) {
+    left: 78.25%;
+    top: 15.68%;
+    width: 21.75%;
+    height: 14.8%;
+    background-image: url(../assets/xp-cloud-east.png);
+  }
+  .cloud-field i:nth-child(7) {
+    left: 58.98%;
+    top: 30.84%;
+    width: 33.2%;
+    height: 12.5%;
+    background-image: url(../assets/xp-cloud-banks.png);
+  }
+  .cloud-field i:nth-child(8) {
+    left: 22.9%;
+    top: 31.26%;
+    width: 15.2%;
+    height: 9.4%;
+    background-image: url(../assets/xp-cloud-tuft.png);
+  }
+  .cloud-field i:nth-child(9) {
+    left: -2.37%;
+    top: 32.9%;
+    width: 21%;
+    height: 6%;
+    background-image: url(../assets/xp-cloud-thin.png);
+  }
+  .cloud-field i:nth-child(10) {
+    left: 90%;
+    top: 40.89%;
+    width: 10%;
+    height: 6%;
+    background-image: url(../assets/xp-cloud-puff.png);
+  }
+  .cloud-field i:nth-child(11) {
+    left: 40.77%;
+    top: 42.18%;
+    width: 9.4%;
+    height: 5%;
+    background-image: url(../assets/xp-cloud-puff.png);
+  }
+  .cloud-field i:nth-child(12) {
+    left: 42.77%;
+    top: 44.72%;
+    width: 34.6%;
+    height: 7.6%;
+    background-image: url(../assets/xp-cloud-thin.png);
+  }
+  .cloud-field i:nth-child(13) {
+    left: 78.88%;
+    top: 48.08%;
+    width: 32%;
+    height: 7%;
+    background-image: url(../assets/xp-cloud-thin.png);
+  }
+  .cloud-field i:nth-child(14) {
+    left: 9.92%;
+    top: 42.96%;
+    width: 38%;
+    height: 8%;
+    background-image: url(../assets/xp-cloud-thin.png);
+  }
+  .cloud-field i:nth-child(15) {
+    left: 69%;
+    top: 51.74%;
+    width: 25%;
+    height: 6.1%;
+    background-image: url(../assets/xp-cloud-thin.png);
+  }
+  .desktop.xp:is(.window-hidden, :has(> .xp-shortcuts)) > .wall > div:first-child {
+    position: absolute;
+    inset: 52.45% 0 0;
+    height: auto;
+    background: none;
+  }
+  .desktop.xp:is(.window-hidden, :has(> .xp-shortcuts)) > .wall > div:first-child::before,
+  .desktop.xp:is(.window-hidden, :has(> .xp-shortcuts)) > .wall > div:first-child::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 57.5%;
+    background: url(../assets/xp-meadow.png) no-repeat right bottom / 100% 100%;
+  }
+  .desktop.xp:is(.window-hidden, :has(> .xp-shortcuts)) > .wall > div:first-child::before {
+    right: 57.35%;
+    width: 74%;
+    transform: scaleX(-1);
+  }
+
+  /* A separate stacking context keeps the focused shortcut under the window. */
+  .xp .xp-shortcuts {
+    --unit: clamp(0.64px, min(0.0651042vw, 0.09765625dvh), 1px);
+    display: grid;
+    position: absolute;
+    top: calc(34 * var(--unit));
+    left: calc(7 * var(--unit));
+    gap: calc(31 * var(--unit));
+    z-index: 0;
+    user-select: none;
+  }
+  .xp .xp-shortcuts + .window {
+    z-index: 1;
+  }
+  .xp .xp-shortcut {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: calc(5 * var(--unit));
+    width: calc(174 * var(--unit));
+    min-height: calc(130 * var(--unit));
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    font:
+      700 calc(24 * var(--unit)) / 1.2 Tahoma,
+      'PingFang SC',
+      'Microsoft YaHei',
+      sans-serif;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: default;
+    touch-action: manipulation;
+    -webkit-user-drag: none;
+  }
+  .xp-emblem {
+    position: relative;
+    display: block;
+    width: calc(92 * var(--unit));
+    height: calc(92 * var(--unit));
+    filter: drop-shadow(1px 2px 1px #03285b80);
+    pointer-events: none;
+  }
+  .xp-emblem img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .xp-emblem svg {
+    position: absolute;
+    width: 33%;
+    height: 33%;
+    left: -10%;
+    bottom: -1%;
+  }
+  .xp-shortcut-name {
+    padding: 1px 3px;
+    -webkit-text-stroke: 0.15em #071129;
+    paint-order: stroke fill;
+    text-shadow: 0 0.1em 0.15em #000a;
+    pointer-events: none;
+  }
+  .xp-shortcut:hover .xp-shortcut-name {
+    background: #105ade70;
+  }
+  .xp-shortcut:focus .xp-shortcut-name {
+    -webkit-text-stroke: 0;
+    background: #1055bc;
+    outline: 1px dotted #e0eaff;
+    text-shadow: none;
+  }
+  .xp-shortcut:focus .xp-emblem::before {
+    content: '';
+    position: absolute;
+    inset: 2%;
+    border-radius: 50%;
+    background: #0062fa60;
+  }
+  .xp .xp-shortcut:focus-visible {
+    outline: 2px dashed white;
+    outline-offset: 2px;
+  }
+  .xp .taskbar .start[aria-expanded='true'] {
+    box-shadow:
+      inset 1px 2px 7px #103709,
+      inset -2px -2px 3px #88c86a;
+  }
+
+  .desktop.xp .taskbar .popup.start-popup {
+    --unit: clamp(0.65px, min(0.0651042vw, 0.09765625dvh), 1px);
+    --rim: max(2px, calc(4 * var(--unit)));
+    top: auto;
+    left: calc(8 * var(--unit));
+    bottom: calc(100% + 9 * var(--unit));
+    width: calc(636 * var(--unit));
+    max-width: calc(100vw - 16px);
+    max-height: calc(100dvh - max(var(--t), 38px) - 16px);
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 0;
+    color: #090b10;
+    font:
+      500 calc(28 * var(--unit)) / 1.18 Tahoma,
+      'PingFang SC',
+      'Microsoft YaHei',
+      sans-serif;
+    border: var(--rim) solid #00349d;
+    border-top-color: #0045bd;
+    border-right-color: #002b8d;
+    border-radius: 0.84em 0.84em 0.43em 0.43em;
+    background: #044ddb;
+    box-shadow: 1px 3px 5px #00234566;
+  }
+  .xp-start-author {
+    display: flex;
+    align-items: center;
+    gap: calc(24 * var(--unit));
+    height: calc(96 * var(--unit));
+    padding-left: calc(32 * var(--unit));
+    color: #fff;
+    font-size: calc(40 * var(--unit));
+    text-shadow: 2px 3px 3px #001651a8;
+    background:
+      linear-gradient(#ffb308, #ff7f00) bottom / 100% calc(6 * var(--unit)) no-repeat,
+      linear-gradient(#a8e4ff, #2378fb 5%, #0047d8 20%, #003ccb 55%, #0063f5 86%, #003098 94%);
+    box-shadow: inset 2px 1px 4px #3985fc;
+  }
+  .xp-start-author img {
+    display: block;
+    width: calc(83 * var(--unit));
+    height: calc(83 * var(--unit));
+    object-fit: contain;
+  }
+  .xp-start-author strong {
+    font-weight: 800;
+  }
+  .xp-start-columns {
+    display: grid;
+    grid-template-columns: 59.6% 40.4%;
+    min-height: calc(408 * var(--unit));
+    background: #fff;
+  }
+  .xp-start-programs {
+    padding: calc(16 * var(--unit)) calc(13 * var(--unit));
+  }
+  .xp-start-programs hr {
+    height: max(1px, calc(2 * var(--unit)));
+    margin: calc(6 * var(--unit)) calc(9 * var(--unit)) calc(12 * var(--unit));
+    border: none;
+    background: #c6c9ce;
+  }
+  .xp-start-tools {
+    padding: calc(22 * var(--unit)) calc(10 * var(--unit));
+    border-left: 2px solid #95bdef;
+    background: linear-gradient(115deg, #d7eaff, #cce4fc);
+    box-shadow: inset -2px 0 4px #91b6e066;
+  }
+  .desktop.xp .taskbar .start-popup .xp-entry {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    gap: calc(21 * var(--unit));
+    min-height: max(44px, calc(72 * var(--unit)));
+    padding: 0 0 0 calc(17 * var(--unit));
+    border-radius: calc(7 * var(--unit));
+    border: max(1px, calc(2 * var(--unit))) solid transparent;
+    box-shadow: none;
+    background: none;
+    font: inherit;
+    color: #080b10;
+    text-decoration: none;
+    text-shadow: none;
+    white-space: nowrap;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .desktop.xp .start-popup .xp-entry + .xp-entry {
+    margin-top: calc(9 * var(--unit));
+  }
+  .xp-entry img,
+  .xp-entry .xp-letter {
+    display: block;
+    flex: none;
+    width: calc(62 * var(--unit));
+    height: calc(62 * var(--unit));
+    object-fit: contain;
+    pointer-events: none;
+    filter: drop-shadow(1px 1px 1px #0d1d4233);
+  }
+  .xp-start-tools .xp-entry img,
+  .xp-help-emblem {
+    width: calc(54 * var(--unit));
+    height: calc(54 * var(--unit));
+  }
+  .xp-help-emblem {
+    display: grid;
+    place-items: center;
+    flex: none;
+    font:
+      800 calc(42 * var(--unit)) / 1 Arial,
+      sans-serif;
+    color: white;
+    text-shadow: 0 1px 2px #00218c;
+    border: 2px solid #082684;
+    border-radius: 50%;
+    background: linear-gradient(#77c4ff, #176bfa 30%, #003dd2 67%, #0f66e7);
+    box-shadow:
+      inset 0 2px 2px #fff,
+      inset 0 -2px 3px #92ecff,
+      1px 2px 2px #00194666;
+  }
+  .desktop.xp .taskbar .start-popup .xp-entry:not(:disabled):hover,
+  .desktop.xp .taskbar .start-popup:not(:has(.xp-entry:hover)) .xp-entry:not(:disabled):focus {
+    color: white;
+    border-color: #003bb7;
+    background: linear-gradient(#4391ff, #066dff 14%, #005af0 55%, #0153da);
+    box-shadow:
+      inset 0 2px 3px #bae8ff,
+      inset 0 -1px #228aff,
+      0 1px 3px #07238833;
+    filter: none;
+    text-shadow: none;
+  }
+  .desktop.xp .taskbar .start-popup .xp-entry:focus-visible {
+    outline: 1px dotted currentColor;
+    outline-offset: -5px;
+  }
+  .desktop.xp .taskbar .start-popup .xp-entry:not(:disabled):active {
+    box-shadow: inset 1px 2px 5px #002d92;
+  }
+  .desktop.xp .start-popup::after {
+    content: '';
+    display: block;
+    height: calc(69 * var(--unit));
+    border-top: 2px solid #0056d9;
+    background: linear-gradient(#64c1ff, #0c6df3 6%, #0053df 43%, #003fc8 90%, #0056e3);
+  }
+}

@@ -13,9 +13,12 @@
     "preview": "vite preview",
     "test": "vitest run tests/unit",
     "test:e2e": "node tests/e2e/check.mjs",
+    "test:links": "node tests/e2e/links.mjs && node tests/e2e/author-layout.mjs",
+    "test:author-visual": "node tests/visual/author.mjs",
     "test:visual": "node tests/visual/capture.mjs"
   },
   "dependencies": {
+    "qrcode-generator": "2.0.4",
     "react": "19.2.8",
     "react-dom": "19.2.8"
   },
@@ -23,6 +26,7 @@
     "@types/react": "19.2.17",
     "@types/react-dom": "19.2.3",
     "@vitejs/plugin-react": "5.2.0",
+    "jsqr": "1.4.0",
     "playwright": "1.64.1",
     "prettier": "3.8.3",
     "sharp": "0.34.5",

@@ -154,7 +154,7 @@ button.primary,
   background-image: url(../assets/aqua-copy.png);
 }
 .aqua .i-finder {
-  background-image: url(../assets/aqua-finder.png);
+  background-image: url(../assets/aqua-finder.svg);
 }
 .aqua .i-fun {
   background-image: url(../assets/aqua-fun.png);
@@ -168,8 +168,8 @@ button.primary,
 .aqua .i-mail {
   background-image: url(../assets/aqua-mail.png);
 }
-.aqua .i-music {
-  background-image: url(../assets/aqua-music.png);
+.aqua .i-douyin {
+  background-image: url(../assets/aqua-douyin.png);
 }
 .aqua .i-palette {
   background-image: url(../assets/aqua-palette.png);
@@ -180,17 +180,17 @@ button.primary,
 .aqua .i-pen {
   background-image: url(../assets/aqua-pen.png);
 }
-.aqua .i-picture {
-  background-image: url(../assets/aqua-picture.png);
+.aqua .i-github {
+  background-image: url(../assets/aqua-github.png);
 }
 .aqua .i-safari {
-  background-image: url(../assets/aqua-safari.png);
+  background-image: url(../assets/aqua-safari.svg);
 }
 .aqua .i-settings {
   background-image: url(../assets/aqua-settings.png);
 }
 .aqua .i-stamp {
-  background-image: url(../assets/aqua-stamp.png);
+  background-image: url(../assets/aqua-stamp.svg);
 }
 .aqua .i-swap {
   background-image: url(../assets/aqua-swap.png);
@@ -199,7 +199,7 @@ button.primary,
   background-image: url(../assets/aqua-system.png);
 }
 .aqua .i-trash {
-  background-image: url(../assets/aqua-trash.png);
+  background-image: url(../assets/aqua-trash.svg);
 }
 .i-mcopy {
   background-image: url(../assets/mobile-copy.png);

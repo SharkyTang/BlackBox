@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 226">
+ <defs>
+ <linearGradient id="rim" x2=".38" y2="1"><stop stop-color="#7d90ad"/><stop offset=".12" stop-color="white"/><stop offset=".34" stop-color="#a1adbf"/><stop offset=".59" stop-color="#5d7599"/><stop offset=".79" stop-color="#f5f7fd"/><stop offset="1" stop-color="#7c8da8"/></linearGradient>
+ <radialGradient id="sea" cx=".47" cy=".39" r=".7"><stop stop-color="#99e5ff"/><stop offset=".55" stop-color="#0071f5"/><stop offset=".83" stop-color="#53b5ff"/><stop offset="1" stop-color="#2375cb"/></radialGradient>
+ <linearGradient id="shine" x2="0" y2="1"><stop stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+ <path id="ray" d="M113 32L123 103L113 113L103 103Z" fill="#fff"/>
+ <g id="axis"><use href="#ray"/><use href="#ray" transform="rotate(90 113 113)"/><use href="#ray" transform="rotate(180 113 113)"/><use href="#ray" transform="rotate(270 113 113)"/></g>
+ </defs>
+ <circle cx="113" cy="113" r="109" fill="url(#rim)" stroke="#435774" stroke-width="3"/>
+ <circle cx="113" cy="113" r="99" fill="#4b5e7a" stroke="white" stroke-width="3"/>
+ <circle cx="113" cy="113" r="91" fill="url(#sea)" stroke="#a7bcd5" stroke-width="3"/>
+ <circle cx="113" cy="113" r="85" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="1.25 6.6" opacity=".72"/>
+ <g opacity=".8"><use href="#axis"/><use href="#axis" transform="translate(113 113) rotate(45) scale(.74) translate(-113 -113)"/></g>
+ <ellipse cx="102" cy="69" rx="68" ry="39" fill="url(#shine)" transform="rotate(-25 102 69)"/>
+ <g transform="rotate(45 113 113)">
+ <path fill="#09193a" opacity=".55" d="M114 13L130 115L114 217L98 115Z"/>
+ <path fill="white" d="M98 113H128L113 214Z"/><path fill="#aebed4" d="M113 113H128L113 214Z"/>
+ <path fill="#f11" d="M98 113H128L113 12Z"/><path fill="#a00000" d="M113 113H128L113 12Z"/>
+ <circle cx="113" cy="113" r="10" fill="url(#rim)" stroke="#6c809f" stroke-width="2"/>
+ </g>
+</svg>

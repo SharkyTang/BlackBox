@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234 240">
+ <defs>
+  <linearGradient id="stamp" x2="0" y2="1"><stop stop-color="#85b0ff"/><stop offset="1" stop-color="#104ed9"/></linearGradient>
+  <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#e1e7f5"/><stop offset=".6" stop-color="#fff"/><stop offset="1" stop-color="#c5cee0"/></linearGradient>
+  <mask id="edge"><rect x="25" y="22" width="184" height="196" rx="2" fill="#fff" stroke="black" stroke-width="10" stroke-linecap="round" stroke-dasharray=".1 18.9" stroke-dashoffset="9.5"/></mask>
+ </defs>
+ <g transform="rotate(-14 117 120)">
+  <rect x="25" y="22" width="184" height="196" fill="#fff" mask="url(#edge)"/>
+  <rect x="42" y="39" width="150" height="162" rx="3" fill="url(#stamp)" stroke="#2252bc" stroke-width="3"/>
+  <rect x="56" y="99" width="122" height="75" rx="5" fill="#032267" opacity=".55"/>
+  <rect x="57" y="95" width="120" height="74" rx="4" fill="url(#paper)" stroke="#687ea8" stroke-width="2"/>
+  <path d="M59 166L110 121H124L175 166" fill="url(#paper)" stroke="#8795af" stroke-width="2.5"/>
+  <path d="M59 99L112 142Q117 146 122 142L175 99" fill="#b2bbd1" stroke="#aab5cb" stroke-width="4"/>
+  <path d="M59 96L112 137Q117 141 122 137L175 96" fill="white" stroke="#8b9cba" stroke-width="2"/>
+ </g>
+</svg>

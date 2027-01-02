@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 234">
+ <defs>
+  <linearGradient id="bin"><stop stop-color="#414f65"/><stop offset=".06" stop-color="#d8e1f0"/><stop offset=".13" stop-color="#8a97ad"/><stop offset=".29" stop-color="#fff"/><stop offset=".46" stop-color="#c3cde0"/><stop offset=".71" stop-color="#929fb6"/><stop offset=".91" stop-color="#62728c"/><stop offset=".975" stop-color="#cdd5e3"/><stop offset="1" stop-color="#586780"/></linearGradient>
+  <linearGradient id="inside"><stop stop-color="#566580"/><stop offset=".35" stop-color="#dce1eb"/><stop offset=".74" stop-color="#95a1ba"/><stop offset="1" stop-color="#48556d"/></linearGradient>
+  <linearGradient id="lip" x2="0" y2="1"><stop stop-color="#8694aa"/><stop offset="1" stop-color="#fefefe"/></linearGradient>
+ </defs>
+ <path d="M5 34 L30 205 C31 239 183 239 184 205L209 34Z" fill="url(#bin)" stroke="#566581" stroke-width="3"/>
+ <path d="M29 198 C34 228 178 228 185 198 L184 207 C174 238 39 238 30 207" fill="#fff" opacity=".18"/>
+ <ellipse cx="107" cy="34" rx="102" ry="30" fill="url(#lip)" stroke="#637492" stroke-width="3"/>
+ <ellipse cx="107" cy="32" rx="91" ry="22" fill="url(#inside)" stroke="#e4eaf6" stroke-width="3"/>
+ <path d="M6 37C13 77 202 77 208 37" stroke="#53627b" stroke-width="3" opacity=".5" fill="none"/>
+</svg>

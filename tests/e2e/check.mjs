@@ -98,7 +98,7 @@ async function run(engine, tool) {
       await page.keyboard.press('Escape')
       if (s === 'xp') {
         await click('.start')
-        await click('.popup button:first-child')
+        await click('.start-popup .xp-start-programs > button:first-child')
       } else await click('.dock button:first-child')
       item.checks.push(stage)
     }
